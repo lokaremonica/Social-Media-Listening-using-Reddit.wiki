@@ -1,0 +1,8 @@
+# Analyzing Reddit User Sentiment and Trends with Python and PySpark"
+# Overview
+Social media listening, also known as social media monitoring or social media intelligence, refers to the process of tracking and analyzing conversations, mentions, and trends across social media platforms. Given that Reddit is a rich source of information and the data is relatively easy to obtain compared to other social media channels, I have attempted to build a social media listening using two approaches – historical data and real-time data. These approaches represent two paradigms in social media listening. Historical data gives us a retrospective view wherein we can study trends over time and obtain aggregated metrics over a larger volume of data. This can help with planning specific campaigns across certain times of the year. Real-time gives us a more immediate pulse of what users are talking about and this can help in gauging the sentiment that’s occurring in real-time which is beneficial for ongoing marketing campaigns, events, AMAs and promotions.
+
+# 1. Data Sources:
+Kaggle - The primary source of historical data was the r/technology subreddit’s historical dataset which is updated on a weekly level and is available [here](https://www.kaggle.com/datasets/curiel/rtechnology-posts-and-comments/data)
+
+From this dataset, as of the end of April 2024, there are over 1.4M comments across 15k posts in the historical data (starting from June 2023). We used PySpark to process this data at scale.
